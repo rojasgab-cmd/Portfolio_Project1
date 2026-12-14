@@ -18,6 +18,8 @@ Frontend: HTML5, Custom CSS, Javascript
 
 JS: Scrollmagic.io
 
+Copilot AI used throughout creation process for building and formatting the site
+
 Deployment: 
 Github - https://github.com/rojasgab-cmd/Portfolio_Project1
 Netlify - https://g-r-portfolio.netlify.app/
