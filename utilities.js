@@ -43,10 +43,10 @@ function initSectionScrollAnimations() {
 
 initSectionScrollAnimations();
 
-function openModal() {
-    document.getElementById("projectModal").style.display = "flex";
+function openModal(projectId) {
+    document.getElementById(projectId).style.display = "flex";
 }
 
-function closeModal() {
-    document.getElementById("projectModal").style.display = "none";
+function closeModal(projectId) {
+    document.getElementById(projectId).style.display = "none";
 }
