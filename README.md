@@ -13,8 +13,11 @@ Three projects that have brief explanations of what they are and how they helped
 
 # Built With
 Optimized for desktop and mobile
+
 Frontend: HTML5, Custom CSS, Javascript
+
 JS: Scrollmagic.io
+
 Deployment: 
 Github - https://github.com/rojasgab-cmd/Portfolio_Project1
 Netlify - https://g-r-portfolio.netlify.app/
