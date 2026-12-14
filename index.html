@@ -40,6 +40,7 @@
             <article>
                 <h3>Prototyping</h3>
                 <p>One of the many classes I have taken at my time in MSU is a interactive prototyping class, which gave me first hand experience at the design process and creation of different technologies and products. From sketching and wireframing to 3D printing and laser cutting, the projects I have created have taught me how to create, troubleshoot, and empathize with consumers.</p>
+                <button class="read-more-btn" onclick="openModal()"> Read More </button>
             </article>
             <article>
                 <h3>3D Modeling</h3>
@@ -61,5 +62,33 @@
     <footer>
         <p>&copy; 2026 Gabriel Rojas. All rights reserved.</p>
     </footer>
+
+    <div id="projectModal" class="modal">
+
+    <div class="modal-content">
+
+        <span class="close-btn" onclick="closeModal()">
+            &times;
+        </span>
+
+        <h2>Project 1</h2>
+
+        <p>
+         detailed explanation of project.
+        </p>
+
+        <h3>Project Goals</h3>
+        <p>
+            Explain what I was trying to accomplish.
+        </p>
+
+        <h3>Challenges</h3>
+        <p>
+            Discuss some of the challenges I encountered
+            and how I overcame them.
+        </p>
+
+    </div>
+</div>
 </body>
 </html>
